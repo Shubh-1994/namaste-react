@@ -1,0 +1,23 @@
+#heading {
+    color: red;
+}
+
+#heading1 {
+    color: green;
+}
+
+#heading2 {
+    color: blue;
+}
+
+#parent {
+    background-color: red;
+}
+
+#child {
+    color: white;
+}
+
+#parent2 {
+    background-color: blue;
+}

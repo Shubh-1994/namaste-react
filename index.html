@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta http-equiv="X-UA-compatible" content="IE=edge"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <link rel="stylesheet" href="./index.css",type="text/css"/>
+        <title>Namaste React</title>
+    </head>
+    <body>
+        <!-- Adding HTML hello world -->
+        <!-- <div id="root"> 
+            <h1>Hello World</h1> 
+        </div> -->
+
+        <!-- Adding JavaScript hello world -->
+        <!-- <script type="text/javascript">
+            const heading = document.createElement("h1");
+            heading.innerHTML = "Hello World from JavaScript";
+            const root = document.getElementById("root");
+            root.appendChild(heading);
+        </script> -->
+
+        <!-- Adding React and React DOM -->
+        <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+        <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+        <!-- Adding root div -->
+        <div id="root"></div> 
+        <div id="root2"></div>
+
+        <!-- If we keep both the scripts in the body tag, 
+         then the second script will override the first script because root render function 
+         overwrite the first script. -->
+
+        <!-- Adding Changes using React and React DOM in script tag -->  
+         <!-- FIRST REACT PROGRAM --> 
+        <!-- We can also use React.createElement("h1", {id: "heading"}, "Hello World from React") to add attributes to the element. -->
+         <!-- the second argument is an object of attributes for the HTML element. -->
+        <!-- <script>
+            const heading = React.createElement("h1", {id: "heading"}, "Hello World from React");
+            const root1 = ReactDOM.createRoot(document.getElementById("root"));
+            root1.render(heading);
+        </script> -->
+
+        <!-- Adding Changes using React and React DOM in script tag -->  
+        <!-- SECOND REACT PROGRAM --> 
+        <script src="./App.js"></script>
+
+
+        <!-- THIRD REACT PROGRAM --> 
+        <!-- Everytime we render a component, we need to create a new root. -->
+        <!-- But whenever render is called, it overwrites the previous render from the same root. -->
+        <!-- This is the correct way to render multiple elements in React. -->
+        <!-- We can also use React.createElement("div", {}, heading1, heading2) to render multiple elements in React. -->
+        <!-- <script>
+            const heading1 = React.createElement("h1", {id: "heading1"}, "Hello World from React");
+            const heading2 = React.createElement("h1", {id: "heading2"}, "Hello World from React");
+            const root2 = ReactDOM.createRoot(document.getElementById("root2"));
+            root2.render(React.createElement("div", {}, heading1, heading2));
+        </script> -->
+    </body>
+</html>
